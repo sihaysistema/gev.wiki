@@ -2,19 +2,28 @@ Generated Economic Value calculations in ERPNext
 1. Introduction
 One of the excellent features of ERPNext is that it contains a wealth of data being captured 
 by its daily, consistent use. This makes it possible to distill this information into useful, condensed reports.
-One important metric that has garnered widespread use in the past years by ñlarge corporations, is what it is known as **Economic Profit**.
-It is also known by its moniker: **Economic Value Added®**, coined in by Joel Stern and Stweart
+One important metric that has garnered widespread use in the past years by large corporations, is what it is known as **Economic Profit**.
+It is also known by its moniker: **Economic Value Added®**, coined in by Joel Stern and Bennet Stewart.
+
+The shortest explanation is this:
+> Generated Economic Value is the profit that remains after deducting the cost of capital invested to generate that profit.
 
 #2. The Problem
 
 #3. The Solution
 
 ##3.1 Installing
+
 ##3.2 Configuring
+
 ##3.3 GEV Report
+
 ###3.3.4 Periodicity Weekly, Monthly, Quarterly, Yearly
+
 ##3.4 Dashboard - Drill Down report
+
 ##3.5 Target GEV and progress toward target
+
 ##3.6 Reference, resources and disclaimer
 
 #4. Under the Hood
